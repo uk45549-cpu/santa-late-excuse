@@ -10,8 +10,8 @@ import os
 import sys
 
 LINE = (
-    "Sorry I'm late — your chimney asked for a verification code, "
-    "and Mrs Claus had my phone."
+    "Sorry I'm late — your chimney wanted a verification code, "
+    "Mrs Claus had my phone, and the reindeer refused to read it aloud."
 )
 
 
